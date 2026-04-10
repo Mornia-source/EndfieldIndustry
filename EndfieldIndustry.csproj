@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<!-- Import tModLoader mod properties -->
+	<Import Project="..\tModLoader.targets" />
+
+	<!-- General -->
+	<PropertyGroup>
+		
+	</PropertyGroup>
+
+	<!-- References -->
+	<ItemGroup>
+		
+	</ItemGroup>
+
+	<ItemGroup>
+		<Compile Remove="Systems\\ConveyorLayerDrawSystem.cs" />
+		<Compile Remove="Systems\\ConveyorTileMigrationSystem.cs" />
+		<Compile Remove="Tiles\\ConveyorTile.cs" />
+		<!-- 资源目录下不应包含 .cs；误放的文件（如 dnSpy 解包产生的 -Module-.cs）会导致编译失败 -->
+		<Compile Remove="Content\**\*.cs" />
+	</ItemGroup>
+
+</Project>

@@ -1,0 +1,192 @@
+Keybinds: {
+	"Stop Power.DisplayName": 停止供电
+	"Start Power.DisplayName": 开始供电
+	"Rotate Junction.DisplayName": 旋转三通
+}
+
+Tiles: {
+	IntegratedCoreTile.MapEntry: 集成核心
+	HydroponicBoxTile.MapEntry: 水培箱
+	PowerPostTile.MapEntry: 供电桩
+	ConveyorTile.MapEntry: 传送带
+	SeedHarvesterTile.MapEntry: 采种机
+	PlanterTile.MapEntry: 种植机
+	ProtocolStorageChestTile.MapEntry: 协议储存箱
+	BottlerTile.MapEntry: 灌装机
+	RefineryTile.MapEntry: 精炼炉
+	ShaperTile.MapEntry: 塑形机
+	AF1MelterTile.MapEntry: AF1「融甲者」
+	// WaterPumpTile.MapEntry: Water Pump Tile
+}
+
+Items: {
+	IntegratedCoreItem: {
+		DisplayName: 集成核心
+		Tooltip: ""
+	}
+
+	PowerPostItem: {
+		DisplayName: 供电桩
+		Tooltip: ""
+	}
+
+	ConveyorItem: {
+		DisplayName: 传送带
+		Tooltip: ""
+	}
+
+	SeedHarvesterItem: {
+		DisplayName: 采种机
+		Tooltip: ""
+	}
+
+	PlanterItem: {
+		DisplayName: 种植机
+		Tooltip: ""
+	}
+
+	ConveyorWrenchItem: {
+		DisplayName: 传送带扳手
+		Tooltip: ""
+	}
+
+	ConveyorCrossItem: {
+		DisplayName: 传送带交叉
+		Tooltip: 只能放置在传送带上
+	}
+
+	ConveyorTeeItem: {
+		DisplayName: 传送带三通
+		Tooltip:
+			'''
+			只能放置在传送带上
+			手持时按R键可旋转
+			'''
+	}
+
+	AF1MelterItem: {
+		DisplayName: AF1「融甲者」
+		Tooltip:
+			'''
+			工业防御炮台。接入电力后对范围内敌人喷射烈焰。
+			火焰为破甲真伤，约每 0.2 秒 120 点基础伤害（由多次命中分担，大体型吃满更高）。
+			不会对玩家造成伤害。
+			'''
+	}
+
+	SolidifiedStardustShard: {
+		DisplayName: 固化星尘碎片
+		Tooltip: ""
+	}
+
+	StardustGauntlet: {
+		DisplayName: 星尘手甲
+		Tooltip: ""
+	}
+
+	StardustLightArmor: {
+		DisplayName: 星尘轻甲
+		Tooltip: ""
+	}
+
+	StardustWaistguard: {
+		DisplayName: 星尘护腰
+		Tooltip: ""
+	}
+
+	ProtocolStorageChestItem: {
+		DisplayName: 协议储存箱
+		Tooltip: ""
+	}
+
+	LifeFruitSeedItem: {
+		DisplayName: 生命果种子
+		Tooltip: ""
+	}
+
+	FishEggItem: {
+		DisplayName: 鱼卵
+		Tooltip: ""
+	}
+
+	HydroponicBoxItem: {
+		DisplayName: 水培箱
+		Tooltip: ""
+	}
+
+	PipeItem: {
+		DisplayName: 水管
+		Tooltip: ""
+	}
+
+	WaterStationIconItem: {
+		DisplayName: 水制作站图标
+		Tooltip: ""
+	}
+
+	BottlerItem: {
+		DisplayName: 灌装机
+		Tooltip: ""
+	}
+
+	RefineryItem: {
+		DisplayName: 精炼炉
+		Tooltip: ""
+	}
+
+	ShaperItem: {
+		DisplayName: 塑形机
+		Tooltip: ""
+	}
+
+	WaterPumpItem: {
+		// DisplayName: Water Pump Item
+		// Tooltip: ""
+	}
+
+	ArtificialLensItem: {
+		DisplayName: 人造晶状体
+		// Tooltip: ""
+	}
+}
+
+Common: {
+	EquipmentGroupLabel: 装备组
+
+	EquipmentGroupSets: {
+		Stardust: {
+			1Piece: 一件套：召唤伤害 +5%
+			3Piece:
+				'''
+				三件套：仆从上限 +1
+				召唤伤害 +10%
+				鞭子范围 +10%
+				星尘守卫伤害 +50%
+				'''
+		}
+	}
+
+	EquipmentGroupSlotOnly: 只能装备装备组装备
+}
+
+Projectiles: {
+	// MachineIconProjectile.DisplayName: Machine Icon Projectile
+	// ConveyorLayerDrawProjectile.DisplayName: Conveyor Layer Draw Projectile
+	// AF1FlameShardProjectile.DisplayName: A F1 Flame Shard Projectile
+}
+
+Configs: {
+	EndfieldClientConfig: {
+		// DisplayName: Endfield Client Config
+
+		IndustrialMode: {
+			// Label: Industrial Mode
+			// Tooltip: ""
+		}
+
+		ShowPowerRange: {
+			// Label: Show Power Range
+			// Tooltip: ""
+		}
+	}
+}

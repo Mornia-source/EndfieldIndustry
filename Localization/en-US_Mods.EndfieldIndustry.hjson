@@ -1,0 +1,188 @@
+Keybinds: {
+	"Stop Power.DisplayName": Stop  Power
+	"Start Power.DisplayName": Start  Power
+	"Rotate Junction.DisplayName": Rotate  Junction
+}
+
+Tiles: {
+	IntegratedCoreTile.MapEntry: Integrated Core Tile
+	HydroponicBoxTile.MapEntry: Hydroponic Box
+	PowerPostTile.MapEntry: Power Post Tile
+	ConveyorTile.MapEntry: Conveyor Tile
+	SeedHarvesterTile.MapEntry: Seed Harvester Tile
+	PlanterTile.MapEntry: Planter Tile
+	ProtocolStorageChestTile.MapEntry: Protocol Storage Chest Tile
+	BottlerTile.MapEntry: Bottler Tile
+	RefineryTile.MapEntry: Refinery Tile
+	ShaperTile.MapEntry: Shaper Tile
+	AF1MelterTile.MapEntry: AF1 "Melter"
+	WaterPumpTile.MapEntry: Water Pump Tile
+}
+
+Items: {
+	IntegratedCoreItem: {
+		DisplayName: Integrated Core Item
+		Tooltip: ""
+	}
+
+	PowerPostItem: {
+		DisplayName: Power Post Item
+		Tooltip: ""
+	}
+
+	ConveyorItem: {
+		DisplayName: Conveyor Item
+		Tooltip: ""
+	}
+
+	SeedHarvesterItem: {
+		DisplayName: Seed Harvester Item
+		Tooltip: ""
+	}
+
+	PlanterItem: {
+		DisplayName: Planter Item
+		Tooltip: ""
+	}
+
+	ConveyorWrenchItem: {
+		DisplayName: Conveyor Wrench Item
+		Tooltip: ""
+	}
+
+	ConveyorCrossItem: {
+		DisplayName: Conveyor Cross Item
+		Tooltip: ""
+	}
+
+	ConveyorTeeItem: {
+		DisplayName: Conveyor Tee Item
+		Tooltip: ""
+	}
+
+	AF1MelterItem: {
+		DisplayName: AF1 "Melter"
+		Tooltip:
+			'''
+			Industrial defense turret. When powered, bathes enemies in flame.
+			Armor-ignoring damage: about 120 base per 0.2s, split across hits (larger targets take more).
+			Does not harm players.
+			'''
+	}
+
+	SolidifiedStardustShard: {
+		DisplayName: Solidified Stardust Shard
+		Tooltip: ""
+	}
+
+	StardustGauntlet: {
+		DisplayName: Stardust Gauntlet
+		Tooltip: ""
+	}
+
+	StardustLightArmor: {
+		DisplayName: Stardust Light Armor
+		Tooltip: ""
+	}
+
+	StardustWaistguard: {
+		DisplayName: Stardust Waistguard
+		Tooltip: ""
+	}
+
+	ProtocolStorageChestItem: {
+		DisplayName: Protocol Storage Chest
+		Tooltip: ""
+	}
+
+	LifeFruitSeedItem: {
+		DisplayName: Life Fruit Seed
+		Tooltip: ""
+	}
+
+	FishEggItem: {
+		DisplayName: Fish Egg
+		Tooltip: ""
+	}
+
+	HydroponicBoxItem: {
+		DisplayName: Hydroponic Box
+		Tooltip: ""
+	}
+
+	PipeItem: {
+		DisplayName: Pipe Item
+		Tooltip: ""
+	}
+
+	WaterStationIconItem: {
+		DisplayName: Water Station Icon Item
+		Tooltip: ""
+	}
+
+	BottlerItem: {
+		DisplayName: Bottler Item
+		Tooltip: ""
+	}
+
+	RefineryItem: {
+		DisplayName: Refinery Item
+		Tooltip: ""
+	}
+
+	ShaperItem: {
+		DisplayName: Shaper Item
+		Tooltip: ""
+	}
+
+	WaterPumpItem: {
+		DisplayName: Water Pump Item
+		Tooltip: ""
+	}
+
+	ArtificialLensItem: {
+		DisplayName: Artificial Lens
+		Tooltip: ""
+	}
+}
+
+Common: {
+	EquipmentGroupLabel: Equipment Group
+
+	EquipmentGroupSets: {
+		Stardust: {
+			1Piece: One-piece: +5% summon damage
+			3Piece:
+				'''
+				Three-piece: +1 max minion
+				+10% summon damage
+				+10% whip range
+				+50% Stardust Guardian damage
+				'''
+		}
+	}
+
+	EquipmentGroupSlotOnly: Only equipment group items can be equipped
+}
+
+Projectiles: {
+	MachineIconProjectile.DisplayName: Machine Icon Projectile
+	ConveyorLayerDrawProjectile.DisplayName: Conveyor Layer Draw Projectile
+	AF1FlameShardProjectile.DisplayName: A F1 Flame Shard Projectile
+}
+
+Configs: {
+	EndfieldClientConfig: {
+		DisplayName: Endfield Client Config
+
+		IndustrialMode: {
+			Label: Industrial Mode
+			Tooltip: ""
+		}
+
+		ShowPowerRange: {
+			Label: Show Power Range
+			Tooltip: ""
+		}
+	}
+}

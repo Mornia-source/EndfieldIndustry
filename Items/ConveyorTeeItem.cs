@@ -1,0 +1,61 @@
+using Terraria;
+using Terraria.ID;
+using Terraria.ModLoader;
+using EndfieldIndustry.Systems;
+
+namespace EndfieldIndustry.Items
+{
+	public class ConveyorTeeItem : ModItem
+	{
+		public override string Texture => "EndfieldIndustry/Content/Images/Item/三通";
+
+		public override void SetDefaults()
+		{
+			Item.width = 16;
+			Item.height = 16;
+			Item.maxStack = 99;
+			Item.value = Item.buyPrice(silver: 10);
+			Item.rare = ItemRarityID.Blue;
+
+			Item.useStyle = ItemUseStyleID.Swing;
+			Item.useTime = 10;
+			Item.useAnimation = 15;
+			Item.useTurn = true;
+			Item.autoReuse = true;
+			Item.consumable = false;
+			Item.createTile = -1;
+		}
+
+		public override bool? UseItem(Player player)
+		{
+			if (!EndfieldPowerSystem.IndustrialMode)
+				return false;
+
+			int i = Player.tileTargetX;
+			int j = Player.tileTargetY;
+			if (!WorldGen.InWorld(i, j, 2))
+				return false;
+			if (!ConveyorLayerSystem.Has(i, j))
+				return false;
+			if (ConveyorJunctionLayerSystem.Has(i, j))
+				return false;
+
+			int defaultRot = 0;
+
+			if (Main.netMode == NetmodeID.MultiplayerClient)
+			{
+				ConveyorJunctionLayerSystem.SendPlaceTeePacketToServer(Mod, i, j, defaultRot);
+				return true;
+			}
+
+			bool placed = ConveyorJunctionLayerSystem.PlaceTeeAt(i, j, defaultRot);
+			if (!placed)
+				return false;
+
+			Item.stack = Item.stack > 0 ? Item.stack - 1 : 0;
+			if (Item.stack <= 0)
+				Item.TurnToAir();
+			return true;
+		}
+	}
+}

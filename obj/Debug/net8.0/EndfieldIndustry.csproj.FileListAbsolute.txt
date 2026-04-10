@@ -1,0 +1,12 @@
+c:\Users\Cherry\Documents\My Games\Terraria\tModLoader\ModSources\EndfieldIndustry\bin\Debug\net8.0\EndfieldIndustry.deps.json
+c:\Users\Cherry\Documents\My Games\Terraria\tModLoader\ModSources\EndfieldIndustry\bin\Debug\net8.0\EndfieldIndustry.dll
+c:\Users\Cherry\Documents\My Games\Terraria\tModLoader\ModSources\EndfieldIndustry\bin\Debug\net8.0\EndfieldIndustry.pdb
+c:\Users\Cherry\Documents\My Games\Terraria\tModLoader\ModSources\EndfieldIndustry\obj\Debug\net8.0\EndfieldIndustry.csproj.AssemblyReference.cache
+c:\Users\Cherry\Documents\My Games\Terraria\tModLoader\ModSources\EndfieldIndustry\obj\Debug\net8.0\EndfieldIndustry.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Cherry\Documents\My Games\Terraria\tModLoader\ModSources\EndfieldIndustry\obj\Debug\net8.0\EndfieldIndustry.AssemblyInfoInputs.cache
+c:\Users\Cherry\Documents\My Games\Terraria\tModLoader\ModSources\EndfieldIndustry\obj\Debug\net8.0\EndfieldIndustry.AssemblyInfo.cs
+c:\Users\Cherry\Documents\My Games\Terraria\tModLoader\ModSources\EndfieldIndustry\obj\Debug\net8.0\EndfieldIndustry.csproj.CoreCompileInputs.cache
+c:\Users\Cherry\Documents\My Games\Terraria\tModLoader\ModSources\EndfieldIndustry\obj\Debug\net8.0\EndfieldIndustry.dll
+c:\Users\Cherry\Documents\My Games\Terraria\tModLoader\ModSources\EndfieldIndustry\obj\Debug\net8.0\refint\EndfieldIndustry.dll
+c:\Users\Cherry\Documents\My Games\Terraria\tModLoader\ModSources\EndfieldIndustry\obj\Debug\net8.0\EndfieldIndustry.pdb
+c:\Users\Cherry\Documents\My Games\Terraria\tModLoader\ModSources\EndfieldIndustry\obj\Debug\net8.0\ref\EndfieldIndustry.dll
